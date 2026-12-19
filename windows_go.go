@@ -72,7 +72,7 @@ type overlayInteractiveArea struct {
 var (
 	overlayHWND           atomic.Uintptr                         //保存弹幕窗口句柄
 	overlayArea           atomic.Pointer[overlayInteractiveArea] //保存控制面板交互区域
-	overlayAreaSpec       atomic.Pointer[overlayInteractiveArea] //保存前端上报的相对交互区域
+	overlayAreaSpec       atomic.Pointer[overlayInteractiveArea] //保存前端上报相对交互区域
 	overlayPassThrough    atomic.Bool                            //保存当前鼠标穿透状态
 	overlayStyleReady     atomic.Bool                            //保存窗口样式是否已经初始化
 	manualInteractiveMode atomic.Bool                            //保存手动交互模式状态
